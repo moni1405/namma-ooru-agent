@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("🌾 Namma Ooru Agent")
+st.title(" Namma Ooru Agent")
 st.subheader("Team INNOVIX - Action Over Advice")
 st.write("Farmer Tamil la pesunga, Agent vela seiyum")
 
